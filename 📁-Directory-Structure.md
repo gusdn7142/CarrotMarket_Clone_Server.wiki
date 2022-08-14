@@ -13,14 +13,14 @@
       |         ├── 📂 src
       |         |    ├── 📂 alertkeyword  
       |         |    |    ├── 📂 model   #DTO 클래스
-      |         |    |    |    ├── GetAlertkeywardRes
-      |         |    |    |    ├── GetAlertPrductRes
-      |         |    |    |    ├── GetAlertRegionRes
-      |         |    |    |    ├── GetALLAlertProductRes
-      |         |    |    |    ├── Keyword
-      |         |    |    |    ├── PatchAlertKeywordReq
-      |         |    |    |    ├── PostAlertKeywordReq
-      |         |    |    |    └── PostAlertKeywordRes
+      |         |    |    |    ├── GetAlertkeywardRes.java 
+      |         |    |    |    ├── GetAlertPrductRes.java 
+      |         |    |    |    ├── GetAlertRegionRes.java 
+      |         |    |    |    ├── GetALLAlertProductRes.java 
+      |         |    |    |    ├── Keyword.java 
+      |         |    |    |    ├── PatchAlertKeywordReq.java 
+      |         |    |    |    ├── PostAlertKeywordReq.java 
+      |         |    |    |    └── PostAlertKeywordRes.java 
       |         |    |    ├── 📄 AlertKeywordController.java   #알림 키워드 도메인 컨트롤러 계층
       |         |    |    ├── 📄 AlertKeywordDao.java          #알림 키워드 데이터 관리 계층
       |         |    |    ├── 📄 AlertKeywordProvider.java     #알림 키워드 프로바이더 계층
