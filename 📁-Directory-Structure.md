@@ -36,7 +36,7 @@
       |         |    ├── 📂 search (생략)
       |         |    ├── 📂 sympathy (생략)
       |         |    ├── 📂 townActivity (생략)
-      |         |    ├── 📂 user (생략)
+      |         |    └── 📂 user (생략)
       |         ├── 📂 utils   
       |         |    ├── 📄 JwtService.java        #jwt 토큰 발급 & 토큰 만료 확인
       |         |    └── 📄 ValidationRegex.java   #정규표현식 메서드 관리
