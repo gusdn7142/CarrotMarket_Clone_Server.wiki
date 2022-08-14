@@ -26,44 +26,22 @@
       |         |    |    ├── 📄 AlertKeywordProvider.java     #알림 키워드 프로바이더 계층
       |         |    |    └── 📄 AlertKeywordService.java      #알림 키워드 서비스 계층
       |         |    ├── 📂 category (생략)
-      |         |    ├── 📂 category (생략)
-      |         |    ├── 📂 category (생략)
-      |         |    ├── 📂 category (생략)
-
-
-
-
-
-
-
-
-
-
-
-
-      |               ├── 📂 util   
-      |               |    ├── 📄 AwsS3Service.java
-      |               |    ├── 📄 JwtService.java
-      |               |    └── 📄 TodayFruitApplication.java
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+      |         |    ├── 📂 chat(생략)
+      |         |    ├── 📂 comment (생략)
+      |         |    ├── 📂 gather(생략)
+      |         |    ├── 📂 lookup (생략)
+      |         |    ├── 📂 product (생략)
+      |         |    ├── 📂 region (생략)
+      |         |    ├── 📂 review (생략)
+      |         |    ├── 📂 search (생략)
+      |         |    ├── 📂 sympathy (생략)
+      |         |    ├── 📂 townActivity (생략)
+      |         |    ├── 📂 user (생략)
+      |         ├── 📂 utils   
+      |         |    ├── 📄 JwtService.java        #jwt 토큰 발급 & 토큰 만료 확인
+      |         |    └── 📄 ValidationRegex.java   #정규표현식 메서드 관리
       └── 📂 resources
-           ├── 📄 applicaiton.yml
-           ├── 📄 application-depth.yml
-           └── 📄 application-steve.yml
+           └── 📄 applicaiton.yml
 📄 .gitignore    
 📄 build.gradle              
 📄 DepthREADME.md   #뎁스의 개발일지                                                       
