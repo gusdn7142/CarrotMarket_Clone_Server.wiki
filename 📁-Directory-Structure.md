@@ -25,18 +25,18 @@
       |         |    |    ├── 📄 AlertKeywordDao.java          #알림 키워드 데이터 관리 계층
       |         |    |    ├── 📄 AlertKeywordProvider.java     #알림 키워드 프로바이더 계층
       |         |    |    └── 📄 AlertKeywordService.java      #알림 키워드 서비스 계층
-      |         |    ├── 📂 category (생략)
-      |         |    ├── 📂 chat(생략)
-      |         |    ├── 📂 comment (생략)
-      |         |    ├── 📂 gather(생략)
-      |         |    ├── 📂 lookup (생략)
-      |         |    ├── 📂 product (생략)
-      |         |    ├── 📂 region (생략)
-      |         |    ├── 📂 review (생략)
-      |         |    ├── 📂 search (생략)
-      |         |    ├── 📂 sympathy (생략)
-      |         |    ├── 📂 townActivity (생략)
-      |         |    └── 📂 user (생략)
+      |         |    ├── 📂 category #(생략) 카테고리 도메인
+      |         |    ├── 📂 chat     #(생략) 채팅 도메인
+      |         |    ├── 📂 comment  #(생략) 댓글 도메인
+      |         |    ├── 📂 gather   #(생략) 모아보기 도메인
+      |         |    ├── 📂 lookup   #(생략) 상품 조회 도메인
+      |         |    ├── 📂 product  #(생략) 상품 도메인  
+      |         |    ├── 📂 region   #(생략) 지역 도메인
+      |         |    ├── 📂 review   #(생략) 리뷰 도메인
+      |         |    ├── 📂 search   #(생략) 검색 도메인
+      |         |    ├── 📂 sympathy #(생략) 공감 도메인
+      |         |    ├── 📂 townActivity #(생략) 동네생활 게시글 도메인
+      |         |    └── 📂 user (생략) #(생략) 사용자 도메인
       |         ├── 📂 utils   
       |         |    ├── 📄 JwtService.java        #jwt 토큰 발급 & 토큰 만료 확인
       |         |    └── 📄 ValidationRegex.java   #정규표현식 메서드 관리
