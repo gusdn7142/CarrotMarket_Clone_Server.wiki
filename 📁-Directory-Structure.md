@@ -27,7 +27,7 @@
       |         |         ├── 📂 model                #도메인과 데이터 전송 객체 (DTO) 
       |         |         ├── 📄 UserController        #컨트롤러 계층 
       |         |         ├── 📄 UserService           #서비스 계층
-      |         |         ├── 📄 UserProvider          #서비스 계층
+      |         |         ├── 📄 UserProvider          #프로바이더 계층
       |         |         └── 📄 UserDao               #레포지토리 계층 
       |         ├── 📂 utils   
       |         |    ├── 📄 JwtService.java        #jwt 토큰 발급 & 토큰 만료 확인
