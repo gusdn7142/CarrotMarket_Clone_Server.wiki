@@ -23,7 +23,7 @@
       |         |    ├── 📂 search                  #(생략) 검색 도메인
       |         |    ├── 📂 sympathy                #(생략) 공감 도메인
       |         |    ├── 📂 townActivity            #(생략) 동네생활 게시글 도메인
-      |         |    └── 📂 user (생략)             #사용자 도메인
+      |         |    └── 📂 user                    #사용자 도메인
       |         |         ├── 📂 model                #도메인과 데이터 전송 객체 (DTO) 
       |         |         ├── 📄 UserController        #컨트롤러 계층 
       |         |         ├── 📄 UserService           #서비스 계층
